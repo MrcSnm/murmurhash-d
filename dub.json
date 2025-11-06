@@ -1,0 +1,8 @@
+{
+    "name": "murmurhash-d",
+    "authors": [
+        "Hipreme"
+    ],
+    "description": "Murmurhash port for D, based on the original implementation from Austin Appleby",
+    "license": "MIT"
+}
